@@ -98,7 +98,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onLoginClick, onNaviga
       <nav className={`landing-nav ${isScrolled ? 'scrolled' : ''}`}>
         <div className="nav-brand" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <img
-            src="/EDULATICS-LOGO-BLACK_FONT.png"
+            src="./EDULATICS-LOGO-BLACK_FONT.png"
             alt="EduLatics Logo"
             className="nav-logo"
             onError={(event) => {

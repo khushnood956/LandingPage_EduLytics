@@ -98,7 +98,7 @@ export const DemoPage: React.FC<DemoPageProps> = ({ onLoginClick, onNavigateView
       <nav className="landing-nav scrolled">
         <div className="nav-brand" onClick={() => onNavigateView('landing')}>
           <img
-            src="/EDULATICS-LOGO-BLACK_FONT.png"
+            src="./EDULATICS-LOGO-BLACK_FONT.png"
             alt="EduLatics Logo"
             className="nav-logo"
             onError={(event) => {
