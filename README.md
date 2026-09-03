@@ -1,67 +1,60 @@
-# EduLatics &mdash; Modern AI-Powered School Management Landing Page
+# EduLatics — Modern AI-Powered School Management Landing Page
 
-A fast, responsive, and modern landing page for **EduLatics**, built with **React**, **TypeScript**, and **Vite**.
-
----
-
-## 🚀 Features
-
-- **Hero & Command Center Mockup**: Live simulated dashboards and mobile student portal with smooth floating animations.
-- **Enterprise Core Modules**: 11 core functional modules including Student Information, Digital Attendance, Academics, Exam Management, Fee Challans & Ledgers, Communication, and AI Assistant.
-- **Role-Based Experience**: Interactive switcher showcasing tailored portal capabilities for Principals, Teachers, Students, Parents, and Accountants.
-- **Interactive AI Co-Pilot Differentiator**: Live simulation console for Principal queries, Teacher lesson generation, multi-channel notice broadcasting, and Student academic tutoring.
-- **Single Cumulative Pricing**: 4 distinct institutional tiers (**Standard**, **Professional**, **Premium**, **Custom**) with clear student-band sizing and quote requests.
-- **Dedicated Forms**:
-  - **Book a Demo (`DemoPage`)**: Structured sales and onboarding request form with interactive feature selection.
-  - **Contact Us (`ContactPage`)**: General inquiries with institution contact details and working hours.
-- **Resilient Form Delivery**: Primary endpoint POSTing with fallback to Formspree / Form3Space and client-side validation.
-- **Accessibility & Motion**: Full support for responsive viewports and `prefers-reduced-motion`.
+A responsive, high-performance SaaS marketing landing page for **EduLatics**, built with **React 18**, **TypeScript**, and **Vite 5**.
 
 ---
 
-## 📁 Directory Structure
+## Features
+
+- **Visual Chapter Rhythm**: Sequence of dark and light chapters providing a cohesive SaaS product narrative.
+- **Large Hero Console**: Desktop 44/56 two-column layout with uncropped Principal executive dashboard preview and mobile stacked layout.
+- **Live Portal Switcher**: Interactive live UI showcases for **Principal Executive Console**, **Teacher Academic Portal**, and **Administration Hub** with charts, schedules, and metrics.
+- **AI School Assistant Simulation**: 4-domain natural language chat console demonstrating safe RAG querying across attendance, teacher exam prep, finance, and student profiles.
+- **Role-Based Experience**: Tailored capability overviews for Leadership, Faculty, Students, Families, and Accountants.
+- **Operational Modules & Future Roadmap**: Visual breakdowns of all core modules and planned expansion features.
+- **4-Tier Responsive Pricing**: Desktop 4-column card grid and mobile 4-option tab selector with dedicated detail card.
+- **Integrated Contact & Demo Form**: Direct on-page demo booking with form validation.
+- **Full Mobile Responsiveness**: Zero horizontal overflow across all viewports down to 320px.
+
+---
+
+## Directory Structure
 
 ```
-.
-├── .github/
-│   └── workflows/
-│       └── deploy.yml          # GitHub Pages automated deployment
+ComingSoon-Landing/
 ├── public/
-│   ├── CNAME                   # Custom domain mapping (edulatics.com)
+│   ├── CNAME                     # Custom domain configuration (edulatics.com)
 │   └── EDULATICS-LOGO-BLACK_FONT.png # Brand logo asset
 ├── src/
+│   ├── assets/
+│   │   ├── logo.png              # Primary dark logo asset
+│   │   └── logo-white.png        # White font logo asset for dark sections
 │   ├── pages/
-│   │   ├── LandingPage.tsx     # Main landing page & pricing section
-│   │   ├── DemoPage.tsx        # Book a Demo inquiry form
-│   │   └── ContactPage.tsx     # Contact Us form & details
+│   │   └── LandingPage.tsx       # Unified landing page component
 │   ├── styles/
-│   │   ├── LandingPage.css     # Design system, layout, motion & responsive rules
-│   │   └── index.css           # Global reset & baseline styles
+│   │   ├── LandingPage.css       # Complete responsive design system
+│   │   └── index.css             # Global reset and typography
 │   ├── utils/
-│   │   └── formSubmit.ts       # Form delivery & fallback handler
-│   ├── App.tsx                 # Root view router & section scroll manager
-│   └── main.tsx                # React application entry point
-├── .env.example                # Example environment variables
-├── .gitignore                  # Git ignore configuration
-├── CNAME                       # Custom domain mapping
-├── index.html                  # Vite HTML entry
-├── package.json                # Project dependencies and scripts
-├── tsconfig.json               # Root TypeScript configuration
-├── tsconfig.app.json           # Application TypeScript compiler options
-├── tsconfig.node.json          # Node/Vite TypeScript configuration
-└── vite.config.ts              # Vite bundler configuration
+│   │   └── formSubmit.ts         # Form delivery handler
+│   ├── App.tsx                   # Main application root
+│   └── main.tsx                  # React DOM entrypoint
+├── .env.example                  # Environment template
+├── .gitignore                    # Git ignore rules
+├── index.html                    # HTML entry template
+├── package.json                  # NPM scripts & dependencies
+└── vite.config.ts                # Vite bundler configuration
 ```
 
 ---
 
-## 🛠️ Development & Build
+## Development & Build
 
 ### 1. Install Dependencies
 ```bash
 npm install
 ```
 
-### 2. Run Local Development Server
+### 2. Start Local Development Server
 ```bash
 npm run dev
 ```
@@ -78,17 +71,5 @@ npm run preview
 
 ---
 
-## ⚙️ Environment Variables
-
-Create a `.env` file based on `.env.example`:
-
-```env
-VITE_FORMS_ENDPOINT=/api/forms
-VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
-```
-
----
-
-## 📄 License
-
-&copy; 2026 EduLatics School Management Ecosystem. All rights reserved.
+## License
+Proprietary & Confidential. Copyright &copy; EduLatics Inc. All rights reserved.

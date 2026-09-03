@@ -3,8 +3,9 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: '/',
   server: {
+    allowedHosts: ['my-local-domain.test', 'frontend_web', 'upturned-babble-railway.ngrok-free.dev'],
     host: '0.0.0.0',
     port: 5173,
     watch: {
